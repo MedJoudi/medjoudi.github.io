@@ -1,234 +1,609 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Mohamed Joudi's Portfolio">
-    <meta name="author" content="MedJoudi">
-    <meta name="keywords" content="MedJoudi, Mohamed Joudi, DevOps, Azure, Automation, Infrastructure, Cloud">
-    <title>Mohamed Joudi's Portfolio</title>
-    <!-- font icons -->
-    <link rel="stylesheet" href="assets/vendors/themify-icons/css/themify-icons.css">
-    <!-- Bootstrap + Main styles -->
-    <link rel="stylesheet" href="assets/css/meyawo.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<!-- Primary SEO -->
+<title>Mohamed Joudi — Azure DevOps Engineer, Cloud Consultant & Azure Trainer</title>
+<meta name="description" content="Mohamed Joudi is an Azure DevOps Engineer and Cloud Infrastructure Consultant with 6+ years of experience across banking, telecom and retail. Freelance DevOps consulting and Azure (AZ-104, AZ-400) trainer at IT-Land.">
+<meta name="keywords" content="Mohamed Joudi, Azure DevOps Engineer, Cloud Infrastructure Consultant, Azure Trainer, Terraform Engineer, Kubernetes Engineer, DevOps Consultant Tunisia">
+<meta name="author" content="Mohamed Joudi">
+<link rel="canonical" href="https://medjoudi.github.io/">
 
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mohamed Joudi — Azure DevOps Engineer & Cloud Consultant">
+<meta property="og:description" content="Designing, automating and optimizing cloud infrastructure and DevOps solutions through Azure, Infrastructure as Code, Kubernetes and modern CI/CD practices.">
+<meta property="og:url" content="https://medjoudi.github.io/">
+<meta property="og:site_name" content="Mohamed Joudi">
+<meta property="og:locale" content="en_US">
+
+<!-- Twitter card -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Mohamed Joudi — Azure DevOps Engineer & Cloud Consultant">
+<meta name="twitter:description" content="Azure DevOps Engineer, Cloud Infrastructure Consultant and Azure Trainer (AZ-104, AZ-400).">
+
+<!-- Structured data: Person -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mohamed Joudi",
+  "jobTitle": "Azure DevOps Engineer",
+  "url": "https://medjoudi.github.io/",
+  "email": "mailto:med.joudi@outlook.com",
+  "sameAs": [
+    "https://github.com/MedJoudi",
+    "https://www.linkedin.com/in/med-joudi/"
+  ],
+  "knowsAbout": ["Microsoft Azure", "DevOps", "Terraform", "Kubernetes", "CI/CD", "Infrastructure as Code"]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
 </head>
+<body>
 
-<body data-spy="scroll" data-target=".navbar" data-offset="40" id="home">
+<a href="#main" class="skip-link">Skip to content</a>
 
-    <!-- Page Navbar -->
-    <nav class="custom-navbar" data-spy="affix" data-offset-top="20">
-        <div class="container">
-            <a class="logo" href="#">MedJoudi</a>
-            <ul class="nav">
-                <li class="item">
-                    <a class="link" href="#home">Home</a>
-                </li>
-                <li class="item">
-                    <a class="link" href="#about">About</a>
-                </li>
-                <li class="item">
-                    <a class="link" href="#tech">Tech Stack</a>
-                </li>
-                <li class="item">
-                    <a class="link" href="#contact">Contact</a>
-                </li>
-            </ul>
-            <a href="javascript:void(0)" id="nav-toggle" class="hamburger hamburger--elastic">
-                <div class="hamburger-box">
-                    <div class="hamburger-inner"></div>
-                </div>
-            </a>
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <a href="#home" class="nav-logo" aria-label="Mohamed Joudi, home">MedJoudi<span class="dot">.</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Expertise</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#training">Training</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Let's talk</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-mobile">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="#about">About</a>
+    <a href="#skills">Expertise</a>
+    <a href="#experience">Experience</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#training">Training</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="home">
+    <div class="wrap">
+      <div class="hero-content">
+        <p class="eyebrow">Available for freelance DevOps missions</p>
+        <h1 class="hero-name">Mohamed Joudi</h1>
+        <p class="hero-role">Azure DevOps Engineer · Cloud Infrastructure Consultant · Azure Trainer</p>
+        <p class="hero-intro">
+          I design, automate and optimize cloud infrastructure and DevOps workflows on Microsoft Azure —
+          combining Infrastructure as Code, Kubernetes and modern CI/CD practices with 6+ years across
+          banking, telecom, retail and education. I also teach Azure certification courses, bridging
+          hands-on engineering with technical mentoring.
+        </p>
+        <div class="hero-ctas">
+          <a href="#experience" class="btn btn-primary">View my experience</a>
+          <a href="assets/Mohamed-Joudi-CV.pdf" class="btn btn-secondary" download>Download CV</a>
+          <a href="#contact" class="btn btn-text">Contact me →</a>
         </div>
-    </nav><!-- End of Page Navbar -->
-
-    <!-- page header -->
-    <header id="home" class="header">
-        <div class="overlay"></div>
-        <div class="header-content container">
-            <h4 class="header-title">
-                <span class="up">HI!</span>
-                <span class="down">I'm Joudi.</span>
-            </h4>
-            <div class="header-subtitle">
-                <h3 class="display-6">
-                    <sppan class="anim"></span>
-                </h3>
-            </div>
-
-            <div class="container d-inline-flex row justify-content-end pt-4">
-                <a class="btn m-2 mx-3 p-1 btn-outline-primary" href="https://github.com/MedJoudi/"><img
-                        src="/assets/imgs/github.png" class="icon" style="width: 50px;" alt="github-link"></a>
-                <a class="btn m-2 mx-3 p-1 btn-outline-info" href="https://www.linkedin.com/in/med-joudi/"><img
-                        src="/assets/imgs/linkedin.png" class="icon" style="width: 50px;" alt="linkedin-link"></a>
-                <a class="btn m-2 mx-3 p-1 btn-outline-primary"
-                    href="https://learn.microsoft.com/en-us/users/mohamed-joudi/transcript/vp1jya8xlzqmzk2?tab=credentials-tab"><img
-                        src="/assets/imgs/microsoft.png" class="icon" style="width: 50px;" alt="microsoft-link"></a>
-            </div>
-
+        <div class="hero-links">
+          <a href="https://github.com/MedJoudi" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .3.21.66.79.55A10.52 10.52 0 0 0 23.5 12c0-6.27-5.23-11.5-11.5-11.5z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/med-joudi/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+          </a>
+          <a href="https://learn.microsoft.com/en-us/users/mohamed-joudi/transcript/vp1jya8xlzqmzk2?tab=credentials-tab" target="_blank" rel="noopener noreferrer" aria-label="Microsoft Learn credentials">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.4 2.4H2.4v9h9v-9zm10.2 0h-9v9h9v-9zM11.4 12.6H2.4v9h9v-9zm10.2 0h-9v9h9v-9z"/></svg>
+          </a>
         </div>
-    </header><!-- end of page header -->
+      </div>
 
-    <!-- about section -->
-    <section class="section pt-0" id="about">
-        <!-- container -->
-        <div class="container text-center">
-            <!-- about wrapper -->
-            <div class="about text-center">
-                <div class="about-caption">
-                    <p class="section-subtitle">Who Am I ?</p>
-                    <h2 class="section-title mb-3">About Me</h2>
-                    <p class="font-weight-normal text-primary">
-                        A passionate <span class="badge bg-info text-light rounded-pill">Azure DevOps Engineer</span>
-                        with a love for building <span>scalable, automated, and efficient
-                            cloud solutions</span>. I thrive in collaborative environments and enjoy tackling challenges
-                        in <span>cloud
-                            infrastructure</span> and <span>automation</span>.
-                    </p>
-                    <button class="btn-rounded btn btn-outline-primary mt-4">Download CV</button>
-                </div>
-            </div><!-- end of about wrapper -->
-        </div><!-- end of container -->
-    </section> <!-- end of about section -->
-    <!-- service section -->
-    <section class="section" id="tech">
-        <div class="container text-center">
-            <h6 class="section-title">Tech Stacks</h6>
-            <!-- row -->
-            <div class="row">
-                <div class="col-6 mb-3">
-                    <div class="card border-info rounded">
-                        <div class="body shadow-lg">
-                            <img src="assets/imgs/automation.png" alt="Image" class="img-fluid w-25 p-3">
-                            <h6 class="title">Scripting / Automatisation</h6>
-                            <div class="svg-container">
-                                <img src="assets/imgs/tools/powershell.svg" alt="Powershell">
-                                <img src="assets/imgs/tools/bash.png" alt="Bash">
-                            </div>
-                            <p class="text-muted p-2">Powershell, Bash, Azure CLI, AI Prompt Engineering.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-6 mb-3">
-                    <div class="card border-success rounded">
-                        <div class="body shadow-lg">
-                            <img src="assets/imgs/toolbox.svg" alt="Image" class="img-fluid w-25 p-3">
-                            <h6 class="title">IaC</h6>
-                            <div class="svg-container">
-                                <img src="assets/imgs/tools/terraform.png" alt="Terraform">
-                                <img src="assets/imgs/tools/ansible.png" alt="Ansible">
-                            </div>
-                            <p class="text-muted p-2">Terraform, Ansible, Bicep, ARM Templates and CLI.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-6 mb-3">
-                    <div class="card border-primary rounded">
-                        <div class="body shadow-lg">
-                            <img src="assets/imgs/startup.svg" alt="Image" class="img-fluid w-25 p-3">
-                            <h6 class="title">CI/CD</h6>
-                            <div class="svg-container">
-                                <img src="assets/imgs/azure/devopsiconpipelines.svg" alt="Pipelines">
-                                <img src="assets/imgs/tools/jenkins.png" alt="Jenkins">
-                                <img src="assets/imgs/tools/github-actions.png" alt="Github Actions">
-                                <img src="assets/imgs/tools/k8s.png" alt="Kubernetes">
-                            </div>
-                            <p class="text-muted p-2">Azure DevOps, Jenkins, Github Actions, Kubernetes.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-6 mb-3">
-                    <div class="card border-danger rounded">
-                        <div class="body shadow-lg">
-                            <img src="assets/imgs/analytics.svg" alt="Image" class="img-fluid w-25 p-3">
-                            <h6 class="title">Monitoring / Security</h6>
-                            <div class="svg-container">
-                                <img src="assets/imgs/tools/graf.png" alt="Grafana">
-                                <img src="assets/imgs/tools/prom.png" alt="Prometheus">
-                            </div>
-                            <p class="text-muted p-2">I use Grafana, Prometheus and Azure Security Center.</p>
-                        </div>
-                    </div>
-                </div>
-            </div><!-- end of row -->
+      <!-- Restrained line-art: a pipeline feeding three nodes — earned visual, not decoration -->
+      <div class="hero-graphic" aria-hidden="true">
+        <svg viewBox="0 0 400 400" fill="none">
+          <circle cx="60" cy="200" r="7" fill="#2f7fe3"/>
+          <path d="M67 200 H150" stroke="#2a3752" stroke-width="1.5"/>
+          <rect x="150" y="178" width="60" height="44" rx="6" stroke="#2a3752" stroke-width="1.5" fill="#121826"/>
+          <text x="180" y="204" fill="#8a94a6" font-size="10" font-family="IBM Plex Mono, monospace" text-anchor="middle">CI/CD</text>
+          <path d="M210 200 H250" stroke="#2a3752" stroke-width="1.5"/>
+          <path d="M250 200 V130" stroke="#2a3752" stroke-width="1.5"/>
+          <path d="M250 200 V270" stroke="#2a3752" stroke-width="1.5"/>
+          <path d="M250 200 V200" stroke="#2a3752" stroke-width="1.5"/>
+          <rect x="250" y="104" width="78" height="52" rx="6" stroke="#2f7fe3" stroke-width="1.5" fill="#121826"/>
+          <text x="289" y="134" fill="#e8edf5" font-size="10" font-family="IBM Plex Mono, monospace" text-anchor="middle">AKS</text>
+          <rect x="250" y="174" width="78" height="52" rx="6" stroke="#2a3752" stroke-width="1.5" fill="#121826"/>
+          <text x="289" y="204" fill="#8a94a6" font-size="10" font-family="IBM Plex Mono, monospace" text-anchor="middle">Terraform</text>
+          <rect x="250" y="244" width="78" height="52" rx="6" stroke="#2a3752" stroke-width="1.5" fill="#121826"/>
+          <text x="289" y="274" fill="#8a94a6" font-size="10" font-family="IBM Plex Mono, monospace" text-anchor="middle">Monitor</text>
+          <circle cx="250" cy="200" r="3" fill="#2f7fe3"/>
+          <path d="M328 130 H360" stroke="#2a3752" stroke-width="1.5"/>
+          <circle cx="368" cy="130" r="6" stroke="#2a3752" stroke-width="1.5" fill="none"/>
+          <path d="M328 200 H360" stroke="#2a3752" stroke-width="1.5"/>
+          <circle cx="368" cy="200" r="6" stroke="#2a3752" stroke-width="1.5" fill="none"/>
+          <path d="M328 270 H360" stroke="#2a3752" stroke-width="1.5"/>
+          <circle cx="368" cy="270" r="6" stroke="#2a3752" stroke-width="1.5" fill="none"/>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Who I am</p>
+        <h2>Engineer first, teacher by choice</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-body">
+          <p>
+            I'm an <strong>Azure DevOps Engineer and Cloud Infrastructure Consultant</strong> with over six
+            years of experience delivering infrastructure, automation and CI/CD work across demanding
+            sectors — banking, telecommunications, education and retail. Since October 2022, I've worked
+            as an independent consultant on freelance missions across Europe, helping teams provision,
+            secure and automate their Azure environments.
+          </p>
+          <p>
+            My day-to-day work centers on <strong>Infrastructure as Code</strong> (Terraform, Bicep, ARM),
+            <strong>Kubernetes</strong> cluster management, and building CI/CD pipelines that make delivery
+            faster and more reliable. I pay close attention to cost, security and operational resilience —
+            not just getting infrastructure running, but keeping it running well.
+          </p>
+          <p>
+            Since September 2025, I've combined that consulting work with a role as an
+            <strong>Azure Cloud Trainer at IT-Land</strong> in Tunis, designing and delivering AZ-104 and
+            AZ-400 certification training. Teaching keeps me close to the fundamentals and sharpens how I
+            explain infrastructure decisions to the teams I consult for — the two roles reinforce each other.
+          </p>
+        </div>
+        <div class="about-facts">
+          <div class="fact">
+            <div class="fact-label">EXPERIENCE</div>
+            <div class="fact-value">6+ years in Cloud &amp; DevOps</div>
+          </div>
+          <div class="fact">
+            <div class="fact-label">FOCUS</div>
+            <div class="fact-value">Microsoft Azure, IaC, Kubernetes, CI/CD</div>
+          </div>
+          <div class="fact">
+            <div class="fact-label">CONSULTING SINCE</div>
+            <div class="fact-value">October 2022</div>
+          </div>
+          <div class="fact">
+            <div class="fact-label">TRAINING SINCE</div>
+            <div class="fact-value">September 2025 · IT-Land</div>
+          </div>
+          <div class="fact">
+            <div class="fact-label">BASED IN</div>
+            <div class="fact-value">Ariana, Tunisia</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TECHNICAL EXPERTISE ============ -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Technical expertise</p>
+        <h2>Tools I use to build and run cloud infrastructure</h2>
+        <p>A working toolkit shaped by real engagements, not a checklist — every category below reflects
+          technologies actually used in consulting or training delivery.</p>
+      </div>
+
+      <div class="skills-list">
+
+        <div class="skill-row">
+          <div>
+            <div class="skill-cat">Cloud Platforms</div>
+            <div class="skill-cat-sub">Primary &amp; secondary</div>
+          </div>
+          <div class="skill-chips">
+            <span class="chip"><img src="assets/imgs/azure/azdevops-color.svg" alt="" loading="lazy">Microsoft Azure</span>
+            <span class="chip">AWS</span>
+          </div>
         </div>
 
-    </section><!-- end of service section -->
+        <div class="skill-row">
+          <div>
+            <div class="skill-cat">DevOps &amp; CI/CD</div>
+            <div class="skill-cat-sub">Pipeline design &amp; delivery</div>
+          </div>
+          <div class="skill-chips">
+            <span class="chip"><img src="assets/imgs/azure/azdevops-color.svg" alt="" loading="lazy">Azure DevOps</span>
+            <span class="chip"><img src="assets/imgs/tools/github-actions.png" alt="" loading="lazy">GitHub Actions</span>
+            <span class="chip"><img src="assets/imgs/tools/jenkins.png" alt="" loading="lazy">Jenkins</span>
+            <span class="chip">GitLab CI</span>
+          </div>
+        </div>
 
+        <div class="skill-row">
+          <div>
+            <div class="skill-cat">Infrastructure as Code</div>
+            <div class="skill-cat-sub">Provisioning &amp; configuration</div>
+          </div>
+          <div class="skill-chips">
+            <span class="chip"><img src="assets/imgs/tools/terraform.png" alt="" loading="lazy">Terraform</span>
+            <span class="chip"><img src="assets/imgs/tools/ansible.png" alt="" loading="lazy">Ansible</span>
+            <span class="chip">Bicep</span>
+            <span class="chip">ARM Templates</span>
+          </div>
+        </div>
 
-    <!-- section -->
-    <section class="section-sm bg-primary">
-        
+        <div class="skill-row">
+          <div>
+            <div class="skill-cat">Containers &amp; Orchestration</div>
+            <div class="skill-cat-sub">Workload packaging &amp; scheduling</div>
+          </div>
+          <div class="skill-chips">
+            <span class="chip">Docker</span>
+            <span class="chip"><img src="assets/imgs/tools/k8s.png" alt="" loading="lazy">Kubernetes</span>
+            <span class="chip">AKS</span>
+            <span class="chip">OpenShift</span>
+          </div>
+        </div>
 
-    </section> <!-- end of section -->
+        <div class="skill-row">
+          <div>
+            <div class="skill-cat">Monitoring &amp; Observability</div>
+            <div class="skill-cat-sub">Operational visibility</div>
+          </div>
+          <div class="skill-chips">
+            <span class="chip"><img src="assets/imgs/tools/prom.png" alt="" loading="lazy">Prometheus</span>
+            <span class="chip"><img src="assets/imgs/tools/graf.png" alt="" loading="lazy">Grafana</span>
+            <span class="chip">Azure Monitor</span>
+          </div>
+        </div>
 
+        <div class="skill-row">
+          <div>
+            <div class="skill-cat">Programming &amp; Scripting</div>
+            <div class="skill-cat-sub">Automation &amp; application layer</div>
+          </div>
+          <div class="skill-chips">
+            <span class="chip"><img src="assets/imgs/tools/powershell.svg" alt="" loading="lazy">PowerShell</span>
+            <span class="chip"><img src="assets/imgs/tools/bash.png" alt="" loading="lazy">Bash</span>
+            <span class="chip">YAML</span>
+            <span class="chip">JSON</span>
+          </div>
+        </div>
 
-    <!-- contact section -->
-    <section class="section" id="contact">
-        <div class="container text-center card border-primary shadow-lg py-4 rounded">
-            <p class="section-subtitle">How can we communicate?</p>
-            <h6 class="section-title mb-4">Contact Me</h6>
-            <!-- contact form -->
-            <form action="https://formspree.io/f/mayznzer" enctype="multipart/form-data" method="POST"
-                class="contact-form col-md-10 col-lg-8 m-auto">
-                <div class="form-row">
-                    <div class="form-group col-sm-6">
-                        <input name="email" type="email" class="form-control" placeholder="Your e-mail..." requried>
-                    </div>
-                    <div class="form-group col-sm-12">
-                        <textarea name="message" rows="6" class="form-control"
-                            placeholder="Your message ..."></textarea>
-                    </div>
-                    <div class="form-group col-sm-12 mt-3">
-                        <input type="submit" value="Send Message" class="btn btn-outline-primary rounded">
-                    </div>
-                </div>
-            </form><!-- end of contact form -->
-        </div><!-- end of container -->
-    </section><!-- end of contact section -->
+      </div>
+    </div>
+  </section>
 
-    <section class="section-sm bg-primary">
+  <!-- ============ EXPERIENCE ============ -->
+  <section id="experience">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Professional experience</p>
+        <h2>Consulting engagements and training roles</h2>
+        <p>Freelance Azure DevOps missions across Europe, alongside a certification training role in Tunis.
+          Metrics shown are as stated for each specific engagement.</p>
+      </div>
 
-    </section> <!-- end of section -->
+      <div class="timeline">
 
-    <!-- footer -->
-    <div class="container">
-        <footer class="footer">
-            <p class="mb-0 lead small">
-                Copyright
-                <script>document.write(new Date().getFullYear())</script>
-                - MedJoudi
-            </p>
-            <div class="social-links text-right m-auto ml-sm-auto">
-                <a target="_blank" href="https://www.facebook.com/le.Joudi/" class="link"><i
-                        class="ti-facebook"></i></a>
-                <a target="_blank" href="https://www.instagram.com/le.joudi/" class="link"><i
-                        class="ti-instagram"></i></a>
+        <div class="tl-item">
+          <div class="tl-dates">SEP 2025 — PRESENT</div>
+          <div class="tl-role">Azure Cloud Trainer &amp; Certification Specialist</div>
+          <div class="tl-org">IT-Land · <span class="loc">Tunis, Tunisia</span></div>
+          <ul class="tl-points">
+            <li>Design and deliver Azure certification training sessions (AZ-104, AZ-400) tailored to the
+              operational needs of DevOps teams and administrators.</li>
+            <li>Continuously maintain and enrich training materials to track evolving Microsoft Azure
+              services and exam content.</li>
+          </ul>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dates">JUN 2025 — MAY 2026</div>
+          <div class="tl-role">FinOps &amp; Pipeline Industrialization Engineer</div>
+          <div class="tl-org">Sky · <span class="loc">Freelance mission, Italy</span></div>
+          <ul class="tl-points">
+            <li>Implemented FinOps strategies and modular Infrastructure as Code to optimize platform cost
+              and reliability.</li>
+            <li>Accelerated feature delivery by deploying GitOps workflows and scalable CI/CD pipelines for
+              development teams.</li>
+          </ul>
+          <div class="tl-metrics">
+            <span class="metric">30% cost reduction</span>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dates">AUG 2024 — JAN 2025</div>
+          <div class="tl-role">Azure DevOps Engineer</div>
+          <div class="tl-org">Citi · <span class="loc">Freelance mission, Spain</span></div>
+          <ul class="tl-points">
+            <li>Led the migration of legacy components to containerized infrastructure (OpenShift) and
+              established a global observability platform.</li>
+            <li>Adopted DevOps practices and IaC to cut infrastructure provisioning time and stabilize
+              release quality.</li>
+          </ul>
+          <div class="tl-metrics">
+            <span class="metric">98.6% faster provisioning</span>
+            <span class="metric">0% release failure rate</span>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dates">OCT 2022 — JUL 2024</div>
+          <div class="tl-role">Azure DevOps &amp; Infrastructure Engineer</div>
+          <div class="tl-org">Mobilize Financial Services · <span class="loc">Freelance, Portugal</span></div>
+          <ul class="tl-points">
+            <li>Ensured deployment and scalability of the solution across cloud and physical infrastructure
+              in Spain, Italy and Portugal.</li>
+            <li>Guaranteed the resilience and performance of critical applications by managing Kubernetes
+              clusters (GKE / on-premise) and the CI/CD chain (Jenkins / GitLab).</li>
+          </ul>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dates">JAN 2022 — JUN 2022</div>
+          <div class="tl-role">AWS Cloud Developer &amp; Administrator — Graduation Internship</div>
+          <div class="tl-org">2B InfoSys · <span class="loc">Tunis, Tunisia</span></div>
+          <ul class="tl-points">
+            <li>Strengthened the web application's security posture by implementing WAF, IAM and encryption
+              controls, and automating compliance audits.</li>
+            <li>Coded the application's entire infrastructure with Terraform to ensure reproducible,
+              versioned and secure deployments on AWS.</li>
+          </ul>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dates">JUN 2019 — AUG 2019</div>
+          <div class="tl-role">IT Administrator — Internship</div>
+          <div class="tl-org">BIAT · <span class="loc">Tunis, Tunisia</span></div>
+          <ul class="tl-points">
+            <li>Provided proactive monitoring of network configurations and resolved connectivity incidents
+              across hybrid environments.</li>
+            <li>Administered user permissions and security groups via Active Directory, applying
+              least-privilege policies.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CERTIFICATIONS ============ -->
+  <section id="certifications">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Certifications</p>
+        <h2>Verified Microsoft, HashiCorp &amp; CNCF credentials</h2>
+      </div>
+
+      <div class="cert-grid">
+        <div class="cert-card">
+          <div class="cert-badge text-badge">AZ<br>400</div>
+          <div>
+            <div class="cert-name">Microsoft Certified: Azure DevOps Engineer Expert</div>
+            <div class="cert-year">2024</div>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-badge"><img src="assets/imgs/azure/az204.png" alt="" loading="lazy"></div>
+          <div>
+            <div class="cert-name">Microsoft Certified: Azure Developer Associate</div>
+            <div class="cert-year">2024</div>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-badge"><img src="assets/imgs/azure/az104.png" alt="" loading="lazy"></div>
+          <div>
+            <div class="cert-name">Microsoft Certified: Azure Administrator Associate</div>
+            <div class="cert-year">2023</div>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-badge"><img src="assets/imgs/azure/az900.png" alt="" loading="lazy"></div>
+          <div>
+            <div class="cert-name">Microsoft Certified: Azure Fundamentals</div>
+            <div class="cert-year">2023</div>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-badge text-badge">TF<br>003</div>
+          <div>
+            <div class="cert-name">HashiCorp Certified: Terraform Associate (003)</div>
+            <div class="cert-year">2025</div>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-badge text-badge">CKA</div>
+          <div>
+            <div class="cert-name">Certified Kubernetes Administrator</div>
+            <div class="cert-year">2025</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRAINING & KNOWLEDGE SHARING ============ -->
+  <section id="training">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Training &amp; knowledge sharing</p>
+        <h2>Teaching the Azure platform, not just using it</h2>
+        <p>Since September 2025 I've taught Azure certification courses at IT-Land, built around
+          hands-on labs rather than slides alone.</p>
+      </div>
+
+      <div class="training-grid">
+        <div class="training-approach">
+          <div class="approach-item">
+            <div class="approach-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14l-4-2-4 2-4-2-4 2z"/></svg>
             </div>
-        </footer>
-    </div> <!-- end of page footer -->
+            <div class="approach-text">
+              <h4>Hands-on labs first</h4>
+              <p>Sessions are built around real Azure environments — provisioning, breaking and fixing
+                things — rather than slide-only theory.</p>
+            </div>
+          </div>
+          <div class="approach-item">
+            <div class="approach-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+            </div>
+            <div class="approach-text">
+              <h4>Content kept current</h4>
+              <p>Materials are continuously updated to track changes to Azure services and the AZ-104 /
+                AZ-400 exam content itself.</p>
+            </div>
+          </div>
+          <div class="approach-item">
+            <div class="approach-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18l6-6-6-6"/></svg>
+            </div>
+            <div class="approach-text">
+              <h4>Architecture explained, not memorized</h4>
+              <p>Labs are paired with the reasoning behind each architecture decision, so trainees can
+                reason about new scenarios, not just pass an exam.</p>
+            </div>
+          </div>
+          <div class="approach-item">
+            <div class="approach-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 20h5v-2a4 4 0 0 0-3-3.87M9 20H4v-2a4 4 0 0 1 3-3.87m5-7.13a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg>
+            </div>
+            <div class="approach-text">
+              <h4>Grounded in consulting work</h4>
+              <p>Examples come from active freelance engagements, keeping the training connected to how
+                teams actually operate Azure day to day.</p>
+            </div>
+          </div>
+        </div>
 
-    <!-- core  -->
-    <script src="assets/vendors/jquery/jquery-3.4.1.js"></script>
-    <script src="assets/vendors/bootstrap/bootstrap.bundle.js"></script>
+        <div class="track-card">
+          <h3>Certification tracks covered</h3>
+          <div class="track">
+            <div class="track-code">AZ-900</div>
+            <div>
+              <div class="track-name">Azure Fundamentals</div>
+              <div class="track-desc">Core cloud concepts, Azure services, pricing and governance for
+                newcomers to the platform.</div>
+            </div>
+          </div>
+          <div class="track">
+            <div class="track-code">AZ-104</div>
+            <div>
+              <div class="track-name">Azure Administrator</div>
+              <div class="track-desc">Identity, storage, compute, virtual networking and resource
+                monitoring in day-to-day Azure administration.</div>
+            </div>
+          </div>
+          <div class="track">
+            <div class="track-code">AZ-400</div>
+            <div>
+              <div class="track-name">Designing &amp; Implementing DevOps Solutions</div>
+              <div class="track-desc">Source control strategy, CI/CD pipeline design, dependency and
+                artifact management, and continuous feedback.</div>
+            </div>
+          </div>
+          <div class="track-note">
+            Lab structure for the AZ-400 track draws on Microsoft's official
+            <a href="https://github.com/MicrosoftLearning/AZ400-DesigningandImplementingMicrosoftDevOpsSolutions" target="_blank" rel="noopener noreferrer">AZ-400 course repository</a>,
+            adapted for in-person delivery.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <!-- bootstrap 3 affix -->
-    <script src="assets/vendors/bootstrap/bootstrap.affix.js"></script>
+  <!-- ============ EDUCATION & LANGUAGES ============ -->
+  <section id="education">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Education &amp; languages</p>
+        <h2>Academic background</h2>
+      </div>
 
-    <!-- Meyawo js -->
-    <script src="assets/js/meyawo.js"></script>
+      <div class="edu-lang-grid">
+        <div>
+          <div class="edu-item">
+            <div class="edu-degree">National Engineering Diploma</div>
+            <div class="edu-school">TEK-UP University, Tunis — Mention: Bien</div>
+            <div class="edu-meta">2019 — 2022</div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-degree">Applied Bachelor's Degree in Telecommunications</div>
+            <div class="edu-school">ISITCOM, Hammam Sousse — Mention: Bien</div>
+            <div class="edu-meta">2016 — 2019</div>
+          </div>
+        </div>
 
-    <!-- Typed effect script -->
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-    <script src="assets/js/typingeffect.js"></script>
+        <div>
+          <div class="lang-item">
+            <span class="lang-name">French</span>
+            <span class="lang-level">Fluent</span>
+          </div>
+          <div class="lang-item">
+            <span class="lang-name">English</span>
+            <span class="lang-level">Professional</span>
+          </div>
+          <div class="lang-item">
+            <span class="lang-name">Arabic</span>
+            <span class="lang-level">Native</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <!-- granim effect script -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/granim/2.0.0/granim.js"></script>
-    <script src="assets/js/g.js"></script>
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="contact-section">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div>
+          <p class="eyebrow">Get in touch</p>
+          <p class="contact-lead">Have an Azure or DevOps challenge to solve? Let's talk.</p>
+        </div>
+        <div class="contact-links">
+          <a class="contact-link" href="mailto:med.joudi@outlook.com">
+            <span><span class="cl-label">EMAIL</span><br>med.joudi@outlook.com</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+          <a class="contact-link" href="https://www.linkedin.com/in/med-joudi/" target="_blank" rel="noopener noreferrer">
+            <span><span class="cl-label">LINKEDIN</span><br>linkedin.com/in/med-joudi</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+          <a class="contact-link" href="https://github.com/MedJoudi" target="_blank" rel="noopener noreferrer">
+            <span><span class="cl-label">GITHUB</span><br>github.com/MedJoudi</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
 
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© <span id="year"></span> Mohamed Joudi</p>
+    <div class="footer-links">
+      <a href="https://github.com/MedJoudi" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/med-joudi/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="mailto:med.joudi@outlook.com">Email</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
 </body>
-
 </html>
